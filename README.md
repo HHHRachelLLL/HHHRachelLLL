@@ -1,16 +1,17 @@
-## Hi there 👋
+# Ruijing (Rachel) Huang
 
-<!--
-**HHHRachelLLL/HHHRachelLLL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Financial Engineering undergraduate at The Chinese University of Hong Kong, Shenzhen, with a concentration in Quantitative Finance.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Economic Target Autoencoder
+A team project on factor investing in Chinese A-shares. The study combines a conditional autoencoder with an economic pricing objective and compares it with PCA, IPCA and RP-PCA.
+
+### Put-option backtesting framework
+A modular research framework covering protective puts, bear put spreads, transaction costs and portfolio-level backtesting.
+
+### PulseCover
+An interactive pitch demo for a parametric weather guarantee.
+
+## Areas of work
+Quantitative finance · machine learning · risk modeling · product prototyping
