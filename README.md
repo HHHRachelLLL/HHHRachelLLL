@@ -1,4 +1,4 @@
-# Ruijing (Rachel) Huang
+# Ruiqing (Rachel) Huang
 
 Financial Engineering undergraduate at The Chinese University of Hong Kong, Shenzhen, with a concentration in Quantitative Finance.
 
