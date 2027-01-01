@@ -7,6 +7,8 @@ Financial Engineering undergraduate at The Chinese University of Hong Kong, Shen
 ### Economic Target Autoencoder
 A team project on factor investing in Chinese A-shares. The study combines a conditional autoencoder with an economic pricing objective and compares it with PCA, IPCA and RP-PCA.
 
+[View repository](https://github.com/HHHRachelLLL/economic-target-autoencoder)
+
 ### Put-option backtesting framework
 A modular research framework covering protective puts, bear put spreads, transaction costs and portfolio-level backtesting.
 
