@@ -13,5 +13,7 @@ A modular research framework covering protective puts, bear put spreads, transac
 ### PulseCover
 An interactive pitch demo for a parametric weather guarantee.
 
+[View repository](https://github.com/HHHRachelLLL/pulsecover)
+
 ## Areas of work
 Quantitative finance · machine learning · risk modeling · product prototyping
