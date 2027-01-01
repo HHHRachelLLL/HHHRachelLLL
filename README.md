@@ -12,6 +12,8 @@ A team project on factor investing in Chinese A-shares. The study combines a con
 ### Put-option backtesting framework
 A modular research framework covering protective puts, bear put spreads, transaction costs and portfolio-level backtesting.
 
+[Project overview (code not currently available)](https://github.com/HHHRachelLLL/put-option-pricing)
+
 ### PulseCover
 An interactive pitch demo for a parametric weather guarantee.
 
